@@ -1,0 +1,35 @@
+# Environnement virtuel
+venv/
+.env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Dossiers temporaires
+.agents/
+temp/
+tmp/
+
+# Logs
+*.log
+
+# Modèles sauvegardés lourds
+*.pkl
+*.joblib
+*.h5
+*.pt
+*.pth
